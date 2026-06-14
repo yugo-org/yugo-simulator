@@ -1,0 +1,7 @@
+paho-mqtt==2.1.0
+python-dotenv==1.0.1
+click==8.1.7
+
+# dev/test
+pytest==8.2.0
+pytest-mock==3.14.0

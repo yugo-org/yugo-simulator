@@ -8,7 +8,7 @@ Simulated GPS trackers for testing the Yugo backend without hardware.
 ![pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-Moves one or more virtual buses along Kathmandu waypoints and publishes the same position and health payloads as [yugo-tracker](https://github.com/yugo-org/yugo-tracker), for [yugo-tracking](https://github.com/yugo-org/yugo-tracking) to consume.
+Moves one or more virtual buses along Kathmandu waypoints and publishes the same position and health payloads as [yugo-tracker-firmware](https://github.com/yugo-org/yugo-tracker-firmware), for [yugo-tracking](https://github.com/yugo-org/yugo-tracking) to consume.
 
 ```mermaid
 flowchart LR

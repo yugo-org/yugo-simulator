@@ -16,6 +16,8 @@ flowchart LR
     B --> T[yugo-tracking]
 ```
 
+[Yugo overview](https://github.com/yugo-org) · [Architecture](https://github.com/yugo-org#architecture) · [Run the platform](https://github.com/yugo-org/yugo-infra)
+
 ## Features
 
 - Single bus or a fleet spread along one route, one thread per bus.
